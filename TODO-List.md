@@ -13,3 +13,4 @@ Welcome to the CodezBank wiki!
 * When creating a snippet, give it a default name.
 * Remember exact tree state save into the file. 
 * Move keywords into the ini file.
+* Add option to run with the ribbon interface.
