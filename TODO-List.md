@@ -17,4 +17,5 @@ Welcome to the CodezBank wiki!
 * Add option to run with the ribbon interface.
 * Add Undo feature.
 * Fix popup menus to incorporate new MFC features.
+* Fix accelerators and shortcut keys.
 
