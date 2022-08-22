@@ -15,3 +15,5 @@ Welcome to the CodezBank wiki!
 * Remember exact tree state save into the file. 
 * Move keywords into the ini file.
 * Add option to run with the ribbon interface.
+* Add Undo feature.
+
