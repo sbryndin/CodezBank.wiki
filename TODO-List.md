@@ -2,6 +2,7 @@ Welcome to the CodezBank wiki!
 
 ## Options page
 
+* Create an Options pages
 * Syntax color selector.
 * Option to load last file on the start.
 * Syntax view font.
