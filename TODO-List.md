@@ -5,6 +5,7 @@ Welcome to the CodezBank wiki!
 * Syntax color selector.
 * Option to load last file on the start.
 * Syntax view font.
+* Add API coloring.
 
 
 ## Application level
