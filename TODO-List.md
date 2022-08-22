@@ -1,12 +1,13 @@
 Welcome to the CodezBank wiki!
 
 ## Options page
----------------
+
 * Syntax color selector.
 * Option to load last file on the start.
 * Syntax view font.
 
 
+## Application level
 
 * When creating a snippet, give it a default name.
 * Remember exact tree state save into the file. 
