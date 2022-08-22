@@ -16,4 +16,5 @@ Welcome to the CodezBank wiki!
 * Move keywords into the ini file.
 * Add option to run with the ribbon interface.
 * Add Undo feature.
+* Fix popup menus to incorporate new MFC features.
 
