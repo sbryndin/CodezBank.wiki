@@ -19,3 +19,7 @@ Welcome to the CodezBank wiki!
 * Fix popup menus to incorporate new MFC features.
 * Fix accelerators and shortcut keys.
 
+## Colored Syntax Editor
+* Move regular expressions parser into separate class.
+
+
